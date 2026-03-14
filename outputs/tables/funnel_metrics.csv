@@ -1,0 +1,7 @@
+metric,value
+views,190953.0
+carts,107422.0
+purchases,24900.0
+view_to_cart_rate,56.25572784926134
+cart_to_purchase_rate,23.179609390999982
+view_to_purchase_rate,13.039857975522773
